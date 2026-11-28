@@ -9,9 +9,9 @@
     "total_citations": 969,
     "h_index": 17,
     "i10_index": 34,
-    "paper_count": 74,
-    "updated": "2026-11-27",
-    "updated_at_utc": "2026-11-27T19:58:26+00:00",
+    "paper_count": 75,
+    "updated": "2026-11-28",
+    "updated_at_utc": "2026-11-28T18:58:17+00:00",
     "source": "serpapi"
   },
   "history": [
@@ -582,6 +582,10 @@
     {
       "date": "2026-11-27",
       "total_citations": 969
+    },
+    {
+      "date": "2026-11-28",
+      "total_citations": 969
     }
   ],
   "all_papers": [
@@ -1025,6 +1029,13 @@
       "venue": "NeurIPS 2026, 2026",
       "citations": 0,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:2KloaMYe4IUC"
+    },
+    {
+      "title": "Learning from Another Angle: Rotation-Based Test-Time Training for Multimodal Large Language Models",
+      "year": "2026",
+      "venue": "arXiv preprint arXiv:2611.28972, 2026",
+      "citations": 0,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:9Nmd_mFXekcC"
     },
     {
       "title": "Beyond Endpoints: B\\'ezier Paths for Vision Foundation Model Adaptation",
