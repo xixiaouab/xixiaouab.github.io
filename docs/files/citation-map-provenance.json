@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "person": "Xi Xiao",
+  "scholar_id": "Q4DnRVgAAAAJ",
+  "scholar_url": "https://scholar.google.com/citations?user=Q4DnRVgAAAAJ",
+  "snapshot_date": "2026-11-28",
+  "generated_at_utc": "2026-11-28T23:19:02.668087+00:00",
+  "citation_map_version": "6.7",
+  "citation_map_source": "https://github.com/ChenLiu-1996/CitationMap",
+  "citation_map_license": "CC BY-NC-SA 4.0",
+  "affiliation_conservative": null,
+  "citation_data_source": "OpenAlex public API; known own-paper whitelist resolved individually",
+  "citation_api": "https://api.openalex.org/",
+  "source_csv": "citation-info.csv",
+  "source_csv_sha256": "6ab135ab1ab3eb15806c8b916c1c2e91fc7bcb17ecfc49e6f99ece91d4eafc4b",
+  "raw_csv_unchanged": true,
+  "stats": {
+    "raw_rows": 5226,
+    "rows_with_finite_coordinates": 5226,
+    "mapped_rows": 5226,
+    "unmapped_rows": 0,
+    "resolved_authors": 2428,
+    "mapped_institutions": 607,
+    "mapped_countries": 55,
+    "unresolved_institution_groups": 0,
+    "mapped_rows_without_country": 0,
+    "institutions_with_multiple_coordinate_pairs": {
+      "Northeastern University": 2,
+      "University of Georgia": 2,
+      "Wuyi University": 2
+    },
+    "mapped_institutions_before_name_disambiguation": 604,
+    "display_name_disambiguation": {
+      "Northeastern University": [
+        "Northeastern University — Boston, United States",
+        "Northeastern University — Shenyang, China"
+      ],
+      "University of Georgia": [
+        "University of Georgia — Athens, United States",
+        "University of Georgia — Tbilisi, Georgia"
+      ],
+      "Wuyi University": [
+        "Wuyi University — Jiangmen, China",
+        "Wuyi University — Wuyishan, China"
+      ]
+    }
+  },
+  "statistics_scope": "Mapped rows and distinct author names, institution names, and nonempty country labels; not total citation counts.",
+  "pin_grouping": "Official create_map groups by affiliation display text. Identically named institutions at different source coordinates are first distinguished with their recorded city/country; raw CSV is unchanged. Groups containing unresolved coordinates are omitted.",
+  "pin_style": "Deterministic default blue (pin_colorful=False)",
+  "display_escaping": "Only author and affiliation display strings are HTML-escaped, with backslash/backtick/dollar encoded for Folium template literals.",
+  "geographic_evidence": "Institution affiliations listed on citing-paper authorships in OpenAlex; coordinates supplied by the OpenAlex institution.geo record. This is a separate citation index from Google Scholar.",
+  "external_assets": "Folium/Leaflet JavaScript, CSS, icon and font CDNs; Natural Earth geometry is embedded and no map tiles are requested.",
+  "map_html_sha256": "9ad87340bd732e69a8e6039bd94f06a692c0b39dd6e11a1a69b940d293baef3a",
+  "collection": {
+    "schema_version": 1,
+    "source": "OpenAlex API",
+    "source_license": "CC0",
+    "snapshot_date": "2026-11-28",
+    "collected_at_utc": "2026-11-28T23:16:58.280249+00:00",
+    "scholar_profile_id": "Q4DnRVgAAAAJ",
+    "own_paper_whitelist_count": 72,
+    "verified_own_paper_count": 63,
+    "unique_verified_own_work_ids": 63,
+    "unresolved_own_paper_count": 9,
+    "citing_work_count": 541,
+    "citation_relationship_count": 762,
+    "csv_rows": 5226,
+    "resolved_author_ids": 2599,
+    "resolved_institutions": 607,
+    "resolved_countries": 55,
+    "institutions_without_valid_geo": [],
+    "citation_pages": [
+      {
+        "url": "https://api.openalex.org/works?filter=cites%3AW7126053009%7CW4415538374%7CW4415190571%7CW4415275272%7CW7166894752%7CW4417085282%7CW4416034312%7CW4411555708%7CW7160179061%7CW7166142209%7CW4406895194%7CW4416369214%7CW4416146665%7CW4416355091%7CW4414879676%7CW7166089320%7CW7134804230%7CW4414129154%7CW4412040101%7CW4408352042%7CW4415894301%7CW4414580635%7CW7137955036%7CW7171360697%7CW4415067157%7CW7203675926%7CW4408954367%7CW4301373693%7CW7123359834%7CW7156243252%7CW7163007973%7CW7162566373%7CW4417432274%7CW4414586074%7CW7161706067%7CW7161677571%7CW7127310057%7CW7119479388%7CW7204933273%7CW4417339136%7CW4415330335%7CW7214718015%7CW7133510747%7CW4416251592%7CW4410551379%7CW7222977155%7CW7201875576%7CW7167597223%7CW7162697374%7CW7211906679%7CW4414968492%7CW7223065525%7CW7234028910%7CW7225324624%7CW7225320661%7CW7224118662%7CW7223059966%7CW7215090361%7CW7214705479%7CW7221780939%7CW7155043929%7CW7222931392%7CW4417339239&per_page=200&page=1&select=id%2Ctitle%2Cdoi%2Cpublication_year%2Cauthorships%2Creferenced_works%2Cids",
+        "page": 1,
+        "count": 541,
+        "returned": 200
+      },
+      {
+        "url": "https://api.openalex.org/works?filter=cites%3AW7126053009%7CW4415538374%7CW4415190571%7CW4415275272%7CW7166894752%7CW4417085282%7CW4416034312%7CW4411555708%7CW7160179061%7CW7166142209%7CW4406895194%7CW4416369214%7CW4416146665%7CW4416355091%7CW4414879676%7CW7166089320%7CW7134804230%7CW4414129154%7CW4412040101%7CW4408352042%7CW4415894301%7CW4414580635%7CW7137955036%7CW7171360697%7CW4415067157%7CW7203675926%7CW4408954367%7CW4301373693%7CW7123359834%7CW7156243252%7CW7163007973%7CW7162566373%7CW4417432274%7CW4414586074%7CW7161706067%7CW7161677571%7CW7127310057%7CW7119479388%7CW7204933273%7CW4417339136%7CW4415330335%7CW7214718015%7CW7133510747%7CW4416251592%7CW4410551379%7CW7222977155%7CW7201875576%7CW7167597223%7CW7162697374%7CW7211906679%7CW4414968492%7CW7223065525%7CW7234028910%7CW7225324624%7CW7225320661%7CW7224118662%7CW7223059966%7CW7215090361%7CW7214705479%7CW7221780939%7CW7155043929%7CW7222931392%7CW4417339239&per_page=200&page=2&select=id%2Ctitle%2Cdoi%2Cpublication_year%2Cauthorships%2Creferenced_works%2Cids",
+        "page": 2,
+        "count": 541,
+        "returned": 200
+      },
+      {
+        "url": "https://api.openalex.org/works?filter=cites%3AW7126053009%7CW4415538374%7CW4415190571%7CW4415275272%7CW7166894752%7CW4417085282%7CW4416034312%7CW4411555708%7CW7160179061%7CW7166142209%7CW4406895194%7CW4416369214%7CW4416146665%7CW4416355091%7CW4414879676%7CW7166089320%7CW7134804230%7CW4414129154%7CW4412040101%7CW4408352042%7CW4415894301%7CW4414580635%7CW7137955036%7CW7171360697%7CW4415067157%7CW7203675926%7CW4408954367%7CW4301373693%7CW7123359834%7CW7156243252%7CW7163007973%7CW7162566373%7CW4417432274%7CW4414586074%7CW7161706067%7CW7161677571%7CW7127310057%7CW7119479388%7CW7204933273%7CW4417339136%7CW4415330335%7CW7214718015%7CW7133510747%7CW4416251592%7CW4410551379%7CW7222977155%7CW7201875576%7CW7167597223%7CW7162697374%7CW7211906679%7CW4414968492%7CW7223065525%7CW7234028910%7CW7225324624%7CW7225320661%7CW7224118662%7CW7223059966%7CW7215090361%7CW7214705479%7CW7221780939%7CW7155043929%7CW7222931392%7CW4417339239&per_page=200&page=3&select=id%2Ctitle%2Cdoi%2Cpublication_year%2Cauthorships%2Creferenced_works%2Cids",
+        "page": 3,
+        "count": 541,
+        "returned": 141
+      }
+    ],
+    "coverage": "All available current OpenAlex citations to individually verified own works; not the complete Google Scholar citation graph.",
+    "affiliation_basis": "Citing-paper authorships.institutions; geographic coordinates from the matching OpenAlex institution.geo object, not inferred from author names.",
+    "own_identity_method": "Known Scholar paper whitelist, exact normalized title plus Xi Xiao coauthorship and known coauthor or explicit UAB affiliation; never all works of a same-name author.",
+    "self_citations": "Included, consistently with the upstream citation map tool; source relationships remain auditable.",
+    "raw_csv_sha256": "6ab135ab1ab3eb15806c8b916c1c2e91fc7bcb17ecfc49e6f99ece91d4eafc4b",
+    "mapped_citing_work_count": 511,
+    "mapped_citation_relationship_count": 718,
+    "unmapped_citing_work_count": 30,
+    "country_label_unit": "Countries and regions as supplied by OpenAlex institution.geo.country",
+    "mapped_own_target_count": 51
+  },
+  "citation_data_license": "CC0"
+}

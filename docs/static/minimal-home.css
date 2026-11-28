@@ -2046,3 +2046,45 @@ footer p {
 @media (max-width:360px) {
  .homepage-v2 .profile-photo-frame { --avatar-width:82px; --avatar-height:103px; }
 }
+
+/* Equal-width footer maps on this homepage; archived layouts remain unchanged. */
+.footer-widgets.footer-maps {
+  align-items: start;
+  gap: 32px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.footer-maps .citation-map-frame {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  display: block;
+  height: 420px;
+  width: 100%;
+}
+
+.footer-maps .citation-map-meta {
+  align-items: baseline;
+  color: var(--muted);
+  display: flex;
+  flex-wrap: wrap;
+  font-size: .78rem;
+  gap: 8px 14px;
+  justify-content: space-between;
+  line-height: 1.5;
+  margin-top: 12px;
+}
+
+@media (max-width: 720px) {
+  .footer-widgets.footer-maps {
+    gap: 36px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .footer-maps .citation-map-frame {
+    height: 390px;
+  }
+}
+
+.footer-maps .footer-widget-card { min-width: 0; }
+.footer-maps .citation-map-caption { color: var(--muted); font-size: .78rem; line-height: 1.5; margin: 10px 0 0; }
