@@ -4,7 +4,7 @@
   "scholar_id": "Q4DnRVgAAAAJ",
   "scholar_url": "https://scholar.google.com/citations?user=Q4DnRVgAAAAJ",
   "snapshot_date": "2026-11-28",
-  "generated_at_utc": "2026-11-28T23:19:02.668087+00:00",
+  "generated_at_utc": "2026-11-28T23:28:15.668314+00:00",
   "citation_map_version": "6.7",
   "citation_map_source": "https://github.com/ChenLiu-1996/CitationMap",
   "citation_map_license": "CC BY-NC-SA 4.0",
@@ -48,10 +48,31 @@
   "statistics_scope": "Mapped rows and distinct author names, institution names, and nonempty country labels; not total citation counts.",
   "pin_grouping": "Official create_map groups by affiliation display text. Identically named institutions at different source coordinates are first distinguished with their recorded city/country; raw CSV is unchanged. Groups containing unresolved coordinates are omitted.",
   "pin_style": "Deterministic default blue (pin_colorful=False)",
+  "cluster_mode": {
+    "implementation": "folium.plugins.MarkerCluster / Leaflet.markercluster 1.1.0",
+    "marker_count": 607,
+    "options": {
+      "showCoverageOnHover": false,
+      "zoomToBoundsOnClick": true,
+      "spiderfyOnMaxZoom": true,
+      "maxClusterRadius": 55
+    },
+    "map_max_zoom": 18,
+    "disable_clustering_at_zoom": null,
+    "behavior": "Clusters split as the map zooms in; clicking a cluster zooms to its bounds. Co-located institutions remain clusterable and can spiderfy, retaining every original marker and safe popup.",
+    "official_documentation": "https://github.com/Leaflet/Leaflet.markercluster/blob/v1.1.0/README.md",
+    "additional_js": [
+      "https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"
+    ],
+    "additional_css": [
+      "https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css",
+      "https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"
+    ]
+  },
   "display_escaping": "Only author and affiliation display strings are HTML-escaped, with backslash/backtick/dollar encoded for Folium template literals.",
   "geographic_evidence": "Institution affiliations listed on citing-paper authorships in OpenAlex; coordinates supplied by the OpenAlex institution.geo record. This is a separate citation index from Google Scholar.",
-  "external_assets": "Folium/Leaflet JavaScript, CSS, icon and font CDNs; Natural Earth geometry is embedded and no map tiles are requested.",
-  "map_html_sha256": "9ad87340bd732e69a8e6039bd94f06a692c0b39dd6e11a1a69b940d293baef3a",
+  "external_assets": "Folium/Leaflet JavaScript, CSS, icon and font CDNs, plus the Leaflet.markercluster script and two stylesheets from cdnjs.cloudflare.com; Natural Earth geometry is embedded and no map tiles are requested.",
+  "map_html_sha256": "e6d4fcf92eb8744aa0849b2802790bb71520509efbf929741c43b986a2f272d0",
   "collection": {
     "schema_version": 1,
     "source": "OpenAlex API",

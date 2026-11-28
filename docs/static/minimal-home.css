@@ -2055,11 +2055,13 @@ footer p {
 }
 
 .footer-maps .citation-map-frame {
+  aspect-ratio: 574 / 313.367;
   background: #fff;
-  border: 1px solid var(--line);
+  border: 0;
   border-radius: 8px;
+  box-sizing: border-box;
   display: block;
-  height: 420px;
+  height: var(--footer-map-height, auto);
   width: 100%;
 }
 
@@ -2081,10 +2083,26 @@ footer p {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .footer-maps .citation-map-frame {
-    height: 390px;
-  }
 }
 
 .footer-maps .footer-widget-card { min-width: 0; }
 .footer-maps .citation-map-caption { color: var(--muted); font-size: .78rem; line-height: 1.5; margin: 10px 0 0; }
+
+/* Scale the complete provider map, including its own two statistics rows. */
+.footer-maps .visitor-map-embed {
+  border: 0;
+  border-radius: 8px;
+  box-sizing: border-box;
+  display: block;
+  height: var(--footer-map-height, auto);
+  min-height: 0;
+  overflow: hidden;
+  padding: 0;
+  width: 100%;
+}
+
+.footer-maps .visitor-map-embed #mapmyvisitors-widget {
+  display: block;
+  margin: 0;
+  transform-origin: top left;
+}
