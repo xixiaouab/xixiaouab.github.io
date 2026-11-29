@@ -6,12 +6,12 @@
     "scholar_id": "Q4DnRVgAAAAJ"
   },
   "summary": {
-    "total_stars": 456,
+    "total_stars": 457,
     "public_repository_count": 46,
     "owned_repository_count": 19,
     "additional_research_repository_count": 27,
-    "updated": "2026-11-28",
-    "updated_at_utc": "2026-11-28T18:58:20+00:00",
+    "updated": "2026-11-29",
+    "updated_at_utc": "2026-11-29T19:15:05+00:00",
     "source": "github_rest_verified_personal_and_coauthored_repositories"
   },
   "scope": {
@@ -144,7 +144,7 @@
       "id": 1123295112,
       "full_name": "yuxiangwei0808/fMRI-LM",
       "html_url": "https://github.com/yuxiangwei0808/fMRI-LM",
-      "stars": 12,
+      "stars": 13,
       "owned": false,
       "papers": [
         {
