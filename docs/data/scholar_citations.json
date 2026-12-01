@@ -9,9 +9,9 @@
     "total_citations": 982,
     "h_index": 18,
     "i10_index": 34,
-    "paper_count": 75,
-    "updated": "2026-11-29",
-    "updated_at_utc": "2026-11-29T19:15:03+00:00",
+    "paper_count": 76,
+    "updated": "2026-12-01",
+    "updated_at_utc": "2026-12-01T00:05:05+00:00",
     "source": "serpapi"
   },
   "history": [
@@ -590,6 +590,10 @@
     {
       "date": "2026-11-29",
       "total_citations": 982
+    },
+    {
+      "date": "2026-12-01",
+      "total_citations": 982
     }
   ],
   "all_papers": [
@@ -1035,9 +1039,16 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:2KloaMYe4IUC"
     },
     {
+      "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
+      "year": "2026",
+      "venue": "arXiv preprint arXiv:2611.34778, 2026",
+      "citations": 0,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:nrtMV_XWKgEC"
+    },
+    {
       "title": "Learning from Another Angle: Rotation-Based Test-Time Training for Multimodal Large Language Models",
       "year": "2026",
-      "venue": "arXiv preprint arXiv:2611.28972, 2026",
+      "venue": "EACL Findings 2027, 2026",
       "citations": 0,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:9Nmd_mFXekcC"
     },

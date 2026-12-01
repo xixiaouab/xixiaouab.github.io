@@ -6,12 +6,12 @@
     "scholar_id": "Q4DnRVgAAAAJ"
   },
   "summary": {
-    "total_stars": 457,
+    "total_stars": 458,
     "public_repository_count": 46,
     "owned_repository_count": 19,
     "additional_research_repository_count": 27,
-    "updated": "2026-11-29",
-    "updated_at_utc": "2026-11-29T19:15:05+00:00",
+    "updated": "2026-12-01",
+    "updated_at_utc": "2026-12-01T00:05:10+00:00",
     "source": "github_rest_verified_personal_and_coauthored_repositories"
   },
   "scope": {
@@ -36,7 +36,7 @@
     ]
   },
   "coverage": {
-    "scholar_paper_count": 75,
+    "scholar_paper_count": 76,
     "audited_paper_count": 72,
     "excluded_paper_count": 1,
     "papers_with_verified_repositories": 36,
@@ -48,6 +48,10 @@
       {
         "scholar_publication_id": "Q4DnRVgAAAAJ:XD-gHx7UXLsC",
         "title": "On-Policy Distillation for LLM Safety: A Routing Approach to Template-Robust Realignment"
+      },
+      {
+        "scholar_publication_id": "Q4DnRVgAAAAJ:nrtMV_XWKgEC",
+        "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents"
       },
       {
         "scholar_publication_id": "Q4DnRVgAAAAJ:9Nmd_mFXekcC",
@@ -197,6 +201,20 @@
       ]
     },
     {
+      "id": 1424022433,
+      "full_name": "Jike338/SPOD",
+      "html_url": "https://github.com/Jike338/SPOD",
+      "stars": 5,
+      "owned": false,
+      "papers": [
+        {
+          "scholar_publication_id": "Q4DnRVgAAAAJ:tzM49s52ZIMC",
+          "title": "Beyond the Teacher: Understanding and Preserving Distillation Overshoot in Agentic On-Policy Distillation",
+          "evidence_url": "https://arxiv.org/abs/2610.25034"
+        }
+      ]
+    },
+    {
       "id": 1382577343,
       "full_name": "Oshikaka/D-HSM",
       "html_url": "https://github.com/Oshikaka/D-HSM",
@@ -221,20 +239,6 @@
           "scholar_publication_id": "Q4DnRVgAAAAJ:uJ-U7cs_P_0C",
           "title": "From Activation to Intervention: Interpreting Sparse Visual Features through Reconstruction",
           "evidence_url": "https://imageomics.github.io/RecSAEI/"
-        }
-      ]
-    },
-    {
-      "id": 1424022433,
-      "full_name": "Jike338/SPOD",
-      "html_url": "https://github.com/Jike338/SPOD",
-      "stars": 4,
-      "owned": false,
-      "papers": [
-        {
-          "scholar_publication_id": "Q4DnRVgAAAAJ:tzM49s52ZIMC",
-          "title": "Beyond the Teacher: Understanding and Preserving Distillation Overshoot in Agentic On-Policy Distillation",
-          "evidence_url": "https://arxiv.org/abs/2610.25034"
         }
       ]
     },
