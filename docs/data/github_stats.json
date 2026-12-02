@@ -6,12 +6,12 @@
     "scholar_id": "Q4DnRVgAAAAJ"
   },
   "summary": {
-    "total_stars": 458,
+    "total_stars": 467,
     "public_repository_count": 46,
     "owned_repository_count": 19,
     "additional_research_repository_count": 27,
-    "updated": "2026-12-01",
-    "updated_at_utc": "2026-12-01T00:05:10+00:00",
+    "updated": "2026-12-02",
+    "updated_at_utc": "2026-12-02T09:01:48+00:00",
     "source": "github_rest_verified_personal_and_coauthored_repositories"
   },
   "scope": {
@@ -64,7 +64,7 @@
       "id": 967744321,
       "full_name": "ChenLiu-1996/LM-Dispersion",
       "html_url": "https://github.com/ChenLiu-1996/LM-Dispersion",
-      "stars": 130,
+      "stars": 131,
       "owned": false,
       "papers": [
         {
@@ -92,7 +92,7 @@
       "id": 1391988195,
       "full_name": "xixiaouab/ReaLVR-code",
       "html_url": "https://github.com/xixiaouab/ReaLVR-code",
-      "stars": 51,
+      "stars": 52,
       "owned": true,
       "papers": [
         {
@@ -120,7 +120,7 @@
       "id": 1226167086,
       "full_name": "KrishnaswamyLab/LM-Dispersion",
       "html_url": "https://github.com/KrishnaswamyLab/LM-Dispersion",
-      "stars": 22,
+      "stars": 23,
       "owned": false,
       "papers": [
         {
@@ -134,7 +134,7 @@
       "id": 1409433099,
       "full_name": "ornl-utome/UtoMe",
       "html_url": "https://github.com/ornl-utome/UtoMe",
-      "stars": 22,
+      "stars": 23,
       "owned": false,
       "papers": [
         {
@@ -229,6 +229,20 @@
       ]
     },
     {
+      "id": 1268901785,
+      "full_name": "xixiaouab/VIGIL",
+      "html_url": "https://github.com/xixiaouab/VIGIL",
+      "stars": 5,
+      "owned": true,
+      "papers": [
+        {
+          "scholar_publication_id": "Q4DnRVgAAAAJ:AXPGKjj_ei8C",
+          "title": "Staying VIGILant: Mitigating Visual Laziness via Counterfactual Visual Alignment in MLLMs",
+          "evidence_url": "https://github.com/xixiaouab/VIGIL/blob/main/README.md"
+        }
+      ]
+    },
+    {
       "id": 1424673781,
       "full_name": "Imageomics/RecSAEI",
       "html_url": "https://github.com/Imageomics/RecSAEI",
@@ -243,16 +257,16 @@
       ]
     },
     {
-      "id": 1268901785,
-      "full_name": "xixiaouab/VIGIL",
-      "html_url": "https://github.com/xixiaouab/VIGIL",
+      "id": 1095381938,
+      "full_name": "xixiaouab/PROBE",
+      "html_url": "https://github.com/xixiaouab/PROBE",
       "stars": 4,
       "owned": true,
       "papers": [
         {
-          "scholar_publication_id": "Q4DnRVgAAAAJ:AXPGKjj_ei8C",
-          "title": "Staying VIGILant: Mitigating Visual Laziness via Counterfactual Visual Alignment in MLLMs",
-          "evidence_url": "https://github.com/xixiaouab/VIGIL/blob/main/README.md"
+          "scholar_publication_id": "Q4DnRVgAAAAJ:WqliGbK-hY8C",
+          "title": "Self-supervised visual prompting for cross-domain road damage detection",
+          "evidence_url": "https://openaccess.thecvf.com/content/WACV2026/papers/Xiao_Self-Supervised_Visual_Prompting_for_Cross-Domain_Road_Damage_Detection_WACV_2026_paper.pdf"
         }
       ]
     },
@@ -285,16 +299,16 @@
       ]
     },
     {
-      "id": 1095381938,
-      "full_name": "xixiaouab/PROBE",
-      "html_url": "https://github.com/xixiaouab/PROBE",
+      "id": 1211883888,
+      "full_name": "xixiaouab/StructLoRA",
+      "html_url": "https://github.com/xixiaouab/StructLoRA",
       "stars": 3,
       "owned": true,
       "papers": [
         {
-          "scholar_publication_id": "Q4DnRVgAAAAJ:WqliGbK-hY8C",
-          "title": "Self-supervised visual prompting for cross-domain road damage detection",
-          "evidence_url": "https://openaccess.thecvf.com/content/WACV2026/papers/Xiao_Self-Supervised_Visual_Prompting_for_Cross-Domain_Road_Damage_Detection_WACV_2026_paper.pdf"
+          "scholar_publication_id": "Q4DnRVgAAAAJ:eJXPG6dFmWUC",
+          "title": "Not All Directions Matter: Towards Structured and Task-Aware Low-Rank Model Adaptation",
+          "evidence_url": "https://github.com/xixiaouab/StructLoRA/blob/main/readme.md"
         }
       ]
     },
@@ -327,6 +341,20 @@
       ]
     },
     {
+      "id": 1404738588,
+      "full_name": "merry7cherry/drift-flow-matching",
+      "html_url": "https://github.com/merry7cherry/drift-flow-matching",
+      "stars": 2,
+      "owned": false,
+      "papers": [
+        {
+          "scholar_publication_id": "Q4DnRVgAAAAJ:eflP2zaiRacC",
+          "title": "Drift Flow Matching",
+          "evidence_url": "https://merry7cherry.github.io/drift-flow-matching/"
+        }
+      ]
+    },
+    {
       "id": 1174119417,
       "full_name": "Oshikaka/HIERAMP",
       "html_url": "https://github.com/Oshikaka/HIERAMP",
@@ -337,6 +365,20 @@
           "scholar_publication_id": "Q4DnRVgAAAAJ:738O_yMBCRsC",
           "title": "HIERAMP: Coarse-to-Fine Autoregressive Amplification for Generative Dataset Distillation",
           "evidence_url": "https://arxiv.org/html/2603.06932v1"
+        }
+      ]
+    },
+    {
+      "id": 1391833821,
+      "full_name": "xixiaouab/FORGE-code",
+      "html_url": "https://github.com/xixiaouab/FORGE-code",
+      "stars": 2,
+      "owned": true,
+      "papers": [
+        {
+          "scholar_publication_id": "Q4DnRVgAAAAJ:NJ774b8OgUMC",
+          "title": "FORGE: Form-Optimal Routing of Grounded Evidence for Frozen LLM Agents",
+          "evidence_url": "https://xixiaouab.github.io/projects/FORGE/"
         }
       ]
     },
@@ -355,20 +397,6 @@
       ]
     },
     {
-      "id": 1211883888,
-      "full_name": "xixiaouab/StructLoRA",
-      "html_url": "https://github.com/xixiaouab/StructLoRA",
-      "stars": 2,
-      "owned": true,
-      "papers": [
-        {
-          "scholar_publication_id": "Q4DnRVgAAAAJ:eJXPG6dFmWUC",
-          "title": "Not All Directions Matter: Towards Structured and Task-Aware Low-Rank Model Adaptation",
-          "evidence_url": "https://github.com/xixiaouab/StructLoRA/blob/main/readme.md"
-        }
-      ]
-    },
-    {
       "id": 1245883774,
       "full_name": "ClinicaAlpha/DCD-3D-MedSeg",
       "html_url": "https://github.com/ClinicaAlpha/DCD-3D-MedSeg",
@@ -379,20 +407,6 @@
           "scholar_publication_id": "Q4DnRVgAAAAJ:q3oQSFYPqjQC",
           "title": "Detail Consistent Stage-Wise Distillation for Efficient 3D MRI Segmentation",
           "evidence_url": "https://arxiv.org/abs/2605.26382"
-        }
-      ]
-    },
-    {
-      "id": 1404738588,
-      "full_name": "merry7cherry/drift-flow-matching",
-      "html_url": "https://github.com/merry7cherry/drift-flow-matching",
-      "stars": 1,
-      "owned": false,
-      "papers": [
-        {
-          "scholar_publication_id": "Q4DnRVgAAAAJ:eflP2zaiRacC",
-          "title": "Drift Flow Matching",
-          "evidence_url": "https://merry7cherry.github.io/drift-flow-matching/"
         }
       ]
     },
@@ -435,20 +449,6 @@
           "scholar_publication_id": "Q4DnRVgAAAAJ:mB3voiENLucC",
           "title": "CryoCCD: Conditional Cycle-consistent Diffusion with Biophysical Modeling for Cryo-EM Synthesis",
           "evidence_url": "https://github.com/runminjiang/CryoCCD"
-        }
-      ]
-    },
-    {
-      "id": 1391833821,
-      "full_name": "xixiaouab/FORGE-code",
-      "html_url": "https://github.com/xixiaouab/FORGE-code",
-      "stars": 1,
-      "owned": true,
-      "papers": [
-        {
-          "scholar_publication_id": "Q4DnRVgAAAAJ:NJ774b8OgUMC",
-          "title": "FORGE: Form-Optimal Routing of Grounded Evidence for Frozen LLM Agents",
-          "evidence_url": "https://xixiaouab.github.io/projects/FORGE/"
         }
       ]
     },
