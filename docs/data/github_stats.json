@@ -6,12 +6,12 @@
     "scholar_id": "Q4DnRVgAAAAJ"
   },
   "summary": {
-    "total_stars": 467,
+    "total_stars": 468,
     "public_repository_count": 46,
     "owned_repository_count": 19,
     "additional_research_repository_count": 27,
-    "updated": "2026-12-02",
-    "updated_at_utc": "2026-12-02T09:01:48+00:00",
+    "updated": "2026-12-03",
+    "updated_at_utc": "2026-12-03T13:27:37+00:00",
     "source": "github_rest_verified_personal_and_coauthored_repositories"
   },
   "scope": {
@@ -64,7 +64,7 @@
       "id": 967744321,
       "full_name": "ChenLiu-1996/LM-Dispersion",
       "html_url": "https://github.com/ChenLiu-1996/LM-Dispersion",
-      "stars": 131,
+      "stars": 132,
       "owned": false,
       "papers": [
         {
