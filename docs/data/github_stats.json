@@ -6,12 +6,12 @@
     "scholar_id": "Q4DnRVgAAAAJ"
   },
   "summary": {
-    "total_stars": 468,
+    "total_stars": 469,
     "public_repository_count": 46,
     "owned_repository_count": 19,
     "additional_research_repository_count": 27,
-    "updated": "2026-12-03",
-    "updated_at_utc": "2026-12-03T13:27:37+00:00",
+    "updated": "2026-12-04",
+    "updated_at_utc": "2026-12-04T19:43:33+00:00",
     "source": "github_rest_verified_personal_and_coauthored_repositories"
   },
   "scope": {
@@ -36,7 +36,7 @@
     ]
   },
   "coverage": {
-    "scholar_paper_count": 76,
+    "scholar_paper_count": 78,
     "audited_paper_count": 72,
     "excluded_paper_count": 1,
     "papers_with_verified_repositories": 36,
@@ -48,6 +48,14 @@
       {
         "scholar_publication_id": "Q4DnRVgAAAAJ:XD-gHx7UXLsC",
         "title": "On-Policy Distillation for LLM Safety: A Routing Approach to Template-Robust Realignment"
+      },
+      {
+        "scholar_publication_id": "Q4DnRVgAAAAJ:0KyAp5RtaNEC",
+        "title": "CommitQuant: Commitment-Aware Quantization for Multimodal Diffusion Language Models"
+      },
+      {
+        "scholar_publication_id": "Q4DnRVgAAAAJ:yB1At4FlUx8C",
+        "title": "UltraEdit: Text-Guided Editing with Adaptive Coupling"
       },
       {
         "scholar_publication_id": "Q4DnRVgAAAAJ:nrtMV_XWKgEC",
@@ -148,7 +156,7 @@
       "id": 1123295112,
       "full_name": "yuxiangwei0808/fMRI-LM",
       "html_url": "https://github.com/yuxiangwei0808/fMRI-LM",
-      "stars": 13,
+      "stars": 14,
       "owned": false,
       "papers": [
         {
