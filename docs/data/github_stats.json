@@ -10,8 +10,8 @@
     "public_repository_count": 46,
     "owned_repository_count": 19,
     "additional_research_repository_count": 27,
-    "updated": "2026-12-04",
-    "updated_at_utc": "2026-12-04T19:43:33+00:00",
+    "updated": "2026-12-05",
+    "updated_at_utc": "2026-12-05T19:15:54+00:00",
     "source": "github_rest_verified_personal_and_coauthored_repositories"
   },
   "scope": {
@@ -46,8 +46,12 @@
         "title": "RL-VLA: Reinforcement Learning VLA Accelerating via Full Asynchronism"
       },
       {
-        "scholar_publication_id": "Q4DnRVgAAAAJ:XD-gHx7UXLsC",
-        "title": "On-Policy Distillation for LLM Safety: A Routing Approach to Template-Robust Realignment"
+        "scholar_publication_id": "Q4DnRVgAAAAJ:nrtMV_XWKgEC",
+        "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents"
+      },
+      {
+        "scholar_publication_id": "Q4DnRVgAAAAJ:uc_IGeMz5qoC",
+        "title": "ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies"
       },
       {
         "scholar_publication_id": "Q4DnRVgAAAAJ:0KyAp5RtaNEC",
@@ -56,10 +60,6 @@
       {
         "scholar_publication_id": "Q4DnRVgAAAAJ:yB1At4FlUx8C",
         "title": "UltraEdit: Text-Guided Editing with Adaptive Coupling"
-      },
-      {
-        "scholar_publication_id": "Q4DnRVgAAAAJ:nrtMV_XWKgEC",
-        "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents"
       },
       {
         "scholar_publication_id": "Q4DnRVgAAAAJ:9Nmd_mFXekcC",
