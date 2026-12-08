@@ -6,12 +6,12 @@
     "scholar_id": "Q4DnRVgAAAAJ"
   },
   "summary": {
-    "total_stars": 469,
-    "public_repository_count": 46,
-    "owned_repository_count": 19,
+    "total_stars": 471,
+    "public_repository_count": 47,
+    "owned_repository_count": 20,
     "additional_research_repository_count": 27,
-    "updated": "2026-12-06",
-    "updated_at_utc": "2026-12-06T19:17:04+00:00",
+    "updated": "2026-12-08",
+    "updated_at_utc": "2026-12-08T00:32:28+00:00",
     "source": "github_rest_verified_personal_and_coauthored_repositories"
   },
   "scope": {
@@ -36,14 +36,18 @@
     ]
   },
   "coverage": {
-    "scholar_paper_count": 78,
+    "scholar_paper_count": 79,
     "audited_paper_count": 72,
     "excluded_paper_count": 1,
     "papers_with_verified_repositories": 36,
     "new_papers_pending_repository_audit": [
       {
-        "scholar_publication_id": "Q4DnRVgAAAAJ:t7zJ5fGR-2UC",
+        "scholar_publication_id": "Q4DnRVgAAAAJ:epqYDVWIO7EC",
         "title": "RL-VLA: Reinforcement Learning VLA Accelerating via Full Asynchronism"
+      },
+      {
+        "scholar_publication_id": "Q4DnRVgAAAAJ:EkHepimYqZsC",
+        "title": "On-policy distillation for llm safety: A routing approach to template-robust realignment"
       },
       {
         "scholar_publication_id": "Q4DnRVgAAAAJ:nrtMV_XWKgEC",
@@ -307,6 +311,20 @@
       ]
     },
     {
+      "id": 1404738588,
+      "full_name": "merry7cherry/drift-flow-matching",
+      "html_url": "https://github.com/merry7cherry/drift-flow-matching",
+      "stars": 3,
+      "owned": false,
+      "papers": [
+        {
+          "scholar_publication_id": "Q4DnRVgAAAAJ:eflP2zaiRacC",
+          "title": "Drift Flow Matching",
+          "evidence_url": "https://merry7cherry.github.io/drift-flow-matching/"
+        }
+      ]
+    },
+    {
       "id": 1211883888,
       "full_name": "xixiaouab/StructLoRA",
       "html_url": "https://github.com/xixiaouab/StructLoRA",
@@ -349,16 +367,16 @@
       ]
     },
     {
-      "id": 1404738588,
-      "full_name": "merry7cherry/drift-flow-matching",
-      "html_url": "https://github.com/merry7cherry/drift-flow-matching",
+      "id": 1406382353,
+      "full_name": "merry7cherry/posterior-flow-matching",
+      "html_url": "https://github.com/merry7cherry/posterior-flow-matching",
       "stars": 2,
       "owned": false,
       "papers": [
         {
-          "scholar_publication_id": "Q4DnRVgAAAAJ:eflP2zaiRacC",
-          "title": "Drift Flow Matching",
-          "evidence_url": "https://merry7cherry.github.io/drift-flow-matching/"
+          "scholar_publication_id": "Q4DnRVgAAAAJ:tKAzc9rXhukC",
+          "title": "Posterior flow matching",
+          "evidence_url": "https://merry7cherry.github.io/posterior-flow-matching/"
         }
       ]
     },
@@ -415,20 +433,6 @@
           "scholar_publication_id": "Q4DnRVgAAAAJ:q3oQSFYPqjQC",
           "title": "Detail Consistent Stage-Wise Distillation for Efficient 3D MRI Segmentation",
           "evidence_url": "https://arxiv.org/abs/2605.26382"
-        }
-      ]
-    },
-    {
-      "id": 1406382353,
-      "full_name": "merry7cherry/posterior-flow-matching",
-      "html_url": "https://github.com/merry7cherry/posterior-flow-matching",
-      "stars": 1,
-      "owned": false,
-      "papers": [
-        {
-          "scholar_publication_id": "Q4DnRVgAAAAJ:tKAzc9rXhukC",
-          "title": "Posterior flow matching",
-          "evidence_url": "https://merry7cherry.github.io/posterior-flow-matching/"
         }
       ]
     },
@@ -639,6 +643,14 @@
           "evidence_url": "https://github.com/xixiaouab/TempFinRAG/blob/main/README.md"
         }
       ]
+    },
+    {
+      "id": 1487580434,
+      "full_name": "xixiaouab/URT",
+      "html_url": "https://github.com/xixiaouab/URT",
+      "stars": 0,
+      "owned": true,
+      "papers": []
     },
     {
       "id": 991702238,
