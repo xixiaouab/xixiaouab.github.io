@@ -9,10 +9,10 @@
     "total_citations": 958,
     "h_index": 17,
     "i10_index": 34,
-    "paper_count": 78,
+    "paper_count": 79,
     "updated": "2026-12-08",
-    "updated_at_utc": "2026-12-08T06:01:37Z",
-    "source": "google_scholar_profile_browser_ui_verified"
+    "updated_at_utc": "2026-12-08T22:25:28+00:00",
+    "source": "serpapi"
   },
   "history": [
     {
@@ -1166,6 +1166,13 @@
       "venue": "2025 IEEE 37th International Conference on Tools with Artificial …, 2025",
       "citations": 0,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:UxriW0iASnsC"
+    },
+    {
+      "title": "Unified Multi-Stage Flow Matching via Conditional Dependent Coupling",
+      "year": "",
+      "venue": "The Fortieth Annual Conference on Neural Information Processing Systems, 0",
+      "citations": 0,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:vDijr-p_gm4C"
     }
   ],
   "top_papers": [
