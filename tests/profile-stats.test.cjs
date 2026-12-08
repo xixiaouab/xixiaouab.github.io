@@ -110,7 +110,7 @@ function fixture(fetcher, options = {}) {
     const result = await f.window.profileStatsReady;
     assert.strictEqual(result.github, github, "An old owned-only cache cannot replace the expanded project total");
     assert.equal(f.calls.length, 3);
-    assert.ok(f.githubNode.link.title.includes("excluding Agent Harness Engineering"));
+    assert.ok(f.githubNode.link.title.includes("Stars across my repositories and coauthored paper projects"));
   }
   console.log("PASS: shared promise, duplicate load, identity guards, cache fallback, failure, no fetch, DOM readiness, timeout");
 })().catch((error) => { console.error(error); process.exitCode = 1; });

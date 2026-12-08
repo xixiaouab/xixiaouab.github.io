@@ -28,12 +28,12 @@ class ScopeTests(unittest.TestCase):
         self.scholar = self.root/'scholar.json'
         self.output = self.root/'stats.json'
         self.config = {'schema_version':1,'profile':{'login':'xixiaouab','scholar_id':SID},
-          'excluded_papers':[{'title':'Agent Harness Engineering: A Survey','scholar_publication_id':SID+':harness',
-                              'repositories':[{'full_name':'Picrew/LLM-Harness'}, {'full_name':'Picrew/awesome-agent-harness','id':999}]}],
+          'excluded_papers':[{'title':'Excluded research survey','scholar_publication_id':SID+':excluded',
+                              'repositories':[{'full_name':'example/Excluded-Survey'}, {'full_name':'example/excluded-survey-tools','id':999}]}],
           'papers':[paper('one','Own paper',['xixiaouab/One']),
                     paper('two','Coauthored project',['friend/Shared','friend/SHARED','old/Shared']),
                     paper('three','Another paper using the same project',['friend/Shared']),
-                    paper('harness','Agent Harness Engineering: A Survey',['Picrew/LLM-Harness','Picrew/awesome-agent-harness']),
+                    paper('excluded','Excluded research survey',['example/Excluded-Survey','example/excluded-survey-tools']),
                     paper('alias','Unrelated-looking renamed exclusion',['renamed/Catalog'])]}
         self.write()
     def tearDown(self): self.temp.cleanup()
@@ -46,7 +46,7 @@ class ScopeTests(unittest.TestCase):
         if '/users/' in url: return [repo('xixiaouab/One',1,21),repo('xixiaouab/Unmapped',2,4)]
         if url.endswith('/renamed/catalog'): return repo('new/Catalog',999,999999)
         if url.endswith(('/friend/shared','/old/shared')): return repo('friend/Shared',3,100)
-        raise AssertionError('Unexpected request, including excluded harness: '+url)
+        raise AssertionError('Unexpected request, including excluded project: '+url)
     def test_deduplication_and_exclusion(self):
         with patch.object(stats,'request_json',side_effect=self.fetch):
             result=stats.collect_snapshot(self.projects,self.scholar)
@@ -55,7 +55,7 @@ class ScopeTests(unittest.TestCase):
         self.assertEqual(result['summary']['additional_research_repository_count'],1)
         shared=next(r for r in result['repositories'] if r['id']==3)
         self.assertEqual(len({p['scholar_publication_id'] for p in shared['papers']}),2)
-        self.assertFalse(any('harness' in r['full_name'].lower() or r['id']==999 for r in result['repositories']))
+        self.assertFalse(any('excluded' in r['full_name'].lower() or r['id']==999 for r in result['repositories']))
     def test_failure_retains_complete_prior_snapshot(self):
         previous={'profile':{'login':'xixiaouab'},'summary':{'total_stars':123}}
         self.output.write_text(json.dumps(previous))

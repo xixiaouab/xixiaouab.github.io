@@ -6,20 +6,7 @@
   },
   "audit_date": "2026-11-20",
   "description": "Public personal repositories plus primary-source-verified projects for coauthored Google Scholar papers. Each GitHub repository ID is counted once.",
-  "excluded_papers": [
-    {
-      "scholar_publication_id": "Q4DnRVgAAAAJ:wbdj-CoPYUoC",
-      "title": "Agent Harness Engineering: A Survey",
-      "repositories": [
-        {
-          "full_name": "Picrew/LLM-Harness"
-        },
-        {
-          "full_name": "Picrew/awesome-agent-harness"
-        }
-      ]
-    }
-  ],
+  "excluded_papers": [],
   "papers": [
     {
       "scholar_publication_id": "Q4DnRVgAAAAJ:p2g8aNsByqUC",
@@ -56,12 +43,6 @@
           "reason": "First-party project page gives exact survey title, Xi Xiao as equal-contribution author, arXiv2510.13219 and a GitHub button to this repository. README independently has the same title and author list. This is the actual survey project, distinct from the unrelated Gu et al. survey fork xixiaouab/Visual-Prompting-Survey."
         }
       ]
-    },
-    {
-      "scholar_publication_id": "Q4DnRVgAAAAJ:wbdj-CoPYUoC",
-      "title": "Agent Harness Engineering: A Survey",
-      "status": "excluded_by_author",
-      "repositories": []
     },
     {
       "scholar_publication_id": "Q4DnRVgAAAAJ:eJXPG6dFmWUC",

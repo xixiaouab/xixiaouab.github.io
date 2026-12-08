@@ -6,13 +6,13 @@
     "affiliation": "ORNL | UAB"
   },
   "summary": {
-    "total_citations": 1009,
-    "h_index": 18,
-    "i10_index": 35,
-    "paper_count": 79,
+    "total_citations": 958,
+    "h_index": 17,
+    "i10_index": 34,
+    "paper_count": 78,
     "updated": "2026-12-08",
-    "updated_at_utc": "2026-12-08T00:32:25+00:00",
-    "source": "serpapi"
+    "updated_at_utc": "2026-12-08T06:01:37Z",
+    "source": "google_scholar_profile_browser_ui_verified"
   },
   "history": [
     {
@@ -617,7 +617,7 @@
     },
     {
       "date": "2026-12-08",
-      "total_citations": 1009
+      "total_citations": 958
     }
   ],
   "all_papers": [
@@ -641,13 +641,6 @@
       "venue": "COLM 2025, 2025",
       "citations": 57,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:zA6iFVUQeVQC"
-    },
-    {
-      "title": "Agent Harness Engineering: A Survey",
-      "year": "2026",
-      "venue": "OpenReview preprint, 2026",
-      "citations": 51,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:wbdj-CoPYUoC"
     },
     {
       "title": "Prompt-based adaptation in large-scale vision models: A survey",
@@ -1198,13 +1191,6 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:zA6iFVUQeVQC"
     },
     {
-      "title": "Agent Harness Engineering: A Survey",
-      "year": "2026",
-      "venue": "OpenReview preprint, 2026",
-      "citations": 51,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:wbdj-CoPYUoC"
-    },
-    {
       "title": "Prompt-based adaptation in large-scale vision models: A survey",
       "year": "2026",
       "venue": "TMLR 2026, 2026",
@@ -1231,6 +1217,13 @@
       "venue": "ICML 2025 Workshop on FM4LS, 2025",
       "citations": 34,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:HDshCWvjkbEC"
+    },
+    {
+      "title": "Sensitivity-lora: Low-load sensitivity-based fine-tuning for large language models",
+      "year": "2025",
+      "venue": "EMNLP Findings 2025, 2025",
+      "citations": 32,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:8AbLer7MMksC"
     }
   ]
 }

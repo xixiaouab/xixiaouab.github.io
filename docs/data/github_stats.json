@@ -20,25 +20,12 @@
     "include_forks": true,
     "include_archived": true,
     "deduplicate_by": "github_repository_id",
-    "excluded_papers": [
-      {
-        "scholar_publication_id": "Q4DnRVgAAAAJ:wbdj-CoPYUoC",
-        "title": "Agent Harness Engineering: A Survey",
-        "repositories": [
-          {
-            "full_name": "Picrew/LLM-Harness"
-          },
-          {
-            "full_name": "Picrew/awesome-agent-harness"
-          }
-        ]
-      }
-    ]
+    "excluded_papers": []
   },
   "coverage": {
-    "scholar_paper_count": 79,
-    "audited_paper_count": 72,
-    "excluded_paper_count": 1,
+    "scholar_paper_count": 78,
+    "audited_paper_count": 71,
+    "excluded_paper_count": 0,
     "papers_with_verified_repositories": 36,
     "new_papers_pending_repository_audit": [
       {

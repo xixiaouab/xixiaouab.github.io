@@ -21,5 +21,7 @@
     "github_stars": 455,
     "scholar_citations": 927
   },
-  "note": "The backup branch pins the complete original repository, including source, assets, scripts, CV, and cached statistics. The standalone old-version entry retains its original source and stylesheet."
+  "note": "The backup branch pins the complete original repository, including source, assets, scripts, CV, and cached statistics. The standalone old-version entry retains its original source and stylesheet.",
+  "public_copy_updated": "2026-12-08",
+  "public_copy_note": "Author-requested publication removals have been applied to the public archived entry. The source hashes and original record counts describe the historical snapshot, not the current public copy."
 }
