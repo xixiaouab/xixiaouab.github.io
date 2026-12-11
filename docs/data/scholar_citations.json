@@ -6,12 +6,12 @@
     "affiliation": "ORNL | UAB"
   },
   "summary": {
-    "total_citations": 958,
+    "total_citations": 957,
     "h_index": 17,
     "i10_index": 34,
-    "paper_count": 79,
-    "updated": "2026-12-10",
-    "updated_at_utc": "2026-12-10T01:30:46+00:00",
+    "paper_count": 80,
+    "updated": "2026-12-11",
+    "updated_at_utc": "2026-12-11T04:25:11+00:00",
     "source": "serpapi"
   },
   "history": [
@@ -622,6 +622,10 @@
     {
       "date": "2026-12-10",
       "total_citations": 958
+    },
+    {
+      "date": "2026-12-11",
+      "total_citations": 957
     }
   ],
   "all_papers": [
@@ -629,7 +633,7 @@
       "title": "Information-theoretic graph fusion with vision-language-action model for policy reasoning and dual robotic control",
       "year": "2026",
       "venue": "Information Fusion, 104193, 2026",
-      "citations": 86,
+      "citations": 85,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:p2g8aNsByqUC"
     },
     {
@@ -969,6 +973,13 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:NaGl4SEjCO4C"
     },
     {
+      "title": "TempFinRAG: Multimodal Temporal Retrieval-Augmented Generation for Point-in-Time Financial Question Answering",
+      "year": "2026",
+      "venue": "Symmetry 18 (9), 1498, 2026",
+      "citations": 3,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:uWiczbcajpAC"
+    },
+    {
       "title": "Transition flow matching",
       "year": "2026",
       "venue": "arXiv preprint arXiv:2603.15689, 2026",
@@ -981,13 +992,6 @@
       "venue": "Geo-spatial Information Science, 1-24, 2026",
       "citations": 3,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:K3LRdlH-MEoC"
-    },
-    {
-      "title": "TempFinRAG: Multimodal Temporal Retrieval-Augmented Generation for Point-in-Time Financial Question Answering",
-      "year": "2026",
-      "venue": "Symmetry 18 (9), 1498, 2026",
-      "citations": 3,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:W5xh706n7nkC"
     },
     {
       "title": "TASAM: Terrain-and-Aware Segment Anything Model for Temporal-Scale Remote Sensing Segmentation",
@@ -1165,6 +1169,13 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:_Re3VWB3Y0AC"
     },
     {
+      "title": "TempFinRAG: Multimodal Temporal Retrieval-Augmented Generation for Point-in-Time Financial Question Answering",
+      "year": "2026",
+      "venue": "Symmetry 18 (9), 1498, 2026",
+      "citations": 0,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:W5xh706n7nkC"
+    },
+    {
       "title": "Boosting Active Learning with Knowledge Transfer",
       "year": "2025",
       "venue": "2025 IEEE 37th International Conference on Tools with Artificial …, 2025",
@@ -1184,7 +1195,7 @@
       "title": "Information-theoretic graph fusion with vision-language-action model for policy reasoning and dual robotic control",
       "year": "2026",
       "venue": "Information Fusion, 104193, 2026",
-      "citations": 86,
+      "citations": 85,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:p2g8aNsByqUC"
     },
     {
