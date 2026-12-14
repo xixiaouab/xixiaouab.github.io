@@ -6,12 +6,12 @@
     "affiliation": "ORNL | UAB"
   },
   "summary": {
-    "total_citations": 959,
+    "total_citations": 962,
     "h_index": 17,
     "i10_index": 34,
-    "paper_count": 79,
-    "updated": "2026-12-13",
-    "updated_at_utc": "2026-12-13T02:57:24+00:00",
+    "paper_count": 78,
+    "updated": "2026-12-14",
+    "updated_at_utc": "2026-12-14T02:28:41+00:00",
     "source": "serpapi"
   },
   "history": [
@@ -634,6 +634,10 @@
     {
       "date": "2026-12-13",
       "total_citations": 959
+    },
+    {
+      "date": "2026-12-14",
+      "total_citations": 962
     }
   ],
   "all_papers": [
@@ -764,13 +768,6 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:JoZmwDi-zQgC"
     },
     {
-      "title": "HIERAMP: Coarse-to-Fine Autoregressive Amplification for Generative Dataset Distillation",
-      "year": "2026",
-      "venue": "CVPR 2026, 2026",
-      "citations": 16,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:738O_yMBCRsC"
-    },
-    {
       "title": "More-brain: Routed mixture of experts for interpretable and generalizable cross-subject fmri visual decoding",
       "year": "2026",
       "venue": "NeurIPS 2025, 2026",
@@ -783,6 +780,13 @@
       "venue": "WACV 2026, 2026",
       "citations": 16,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:WqliGbK-hY8C"
+    },
+    {
+      "title": "Cibr: Cross-modal information bottleneck regularization for robust clip generalization",
+      "year": "2025",
+      "venue": "International Conference on Artificial Neural Networks, 247-259, 2025",
+      "citations": 16,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:1sJd4Hv_s6UC"
     },
     {
       "title": "Mgd-yolo: An enhanced road defect detection algorithm based on multi-scale attention feature fusion",
@@ -799,11 +803,11 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:geHnlv5EZngC"
     },
     {
-      "title": "Cibr: Cross-modal information bottleneck regularization for robust clip generalization",
-      "year": "2025",
-      "venue": "International Conference on Artificial Neural Networks, 247-259, 2025",
+      "title": "HIERAMP: Coarse-to-Fine Autoregressive Amplification for Generative Dataset Distillation",
+      "year": "2026",
+      "venue": "CVPR 2026, 2026",
       "citations": 15,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:1sJd4Hv_s6UC"
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:738O_yMBCRsC"
     },
     {
       "title": "Visual Variational Autoencoder Prompt Tuning",
@@ -960,6 +964,13 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:PR6Y55bgFSsC"
     },
     {
+      "title": "Toward agentic robotics: A large-scale study of harness design for robot-use agents",
+      "year": "2026",
+      "venue": "arXiv preprint arXiv:2611.34778, 2026",
+      "citations": 4,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:nrtMV_XWKgEC"
+    },
+    {
       "title": "Rethinking latent visual reasoning: Grounding latent reasoning in visual evidence",
       "year": "2026",
       "venue": "arXiv preprint arXiv:2609.34563, 2026",
@@ -972,6 +983,13 @@
       "venue": "EMNLP 2026 Findings, 2026",
       "citations": 4,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:Tiz5es2fbqcC"
+    },
+    {
+      "title": "TASAM: Terrain-and-Aware Segment Anything Model for Temporal-Scale Remote Sensing Segmentation",
+      "year": "2025",
+      "venue": "2025 IEEE 37th International Conference on Tools with Artificial …, 2025",
+      "citations": 4,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:OU6Ihb5iCvQC"
     },
     {
       "title": "Towards Foundation Models for Cryo-ET Subtomogram Analysis",
@@ -1002,25 +1020,11 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:W5xh706n7nkC"
     },
     {
-      "title": "TASAM: Terrain-and-Aware Segment Anything Model for Temporal-Scale Remote Sensing Segmentation",
-      "year": "2025",
-      "venue": "2025 IEEE 37th International Conference on Tools with Artificial …, 2025",
-      "citations": 3,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:OU6Ihb5iCvQC"
-    },
-    {
       "title": "CryoCCD: Conditional Cycle-consistent Diffusion with Biophysical Modeling for Cryo-EM Synthesis",
       "year": "2025",
       "venue": "TMLR 2026, 2025",
       "citations": 3,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:mB3voiENLucC"
-    },
-    {
-      "title": "On-policy distillation for llm safety: A routing approach to template-robust realignment",
-      "year": "2026",
-      "venue": "arXiv preprint arXiv:2607.27081, 2026",
-      "citations": 2,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:EkHepimYqZsC"
     },
     {
       "title": "E2CB2former: Effecitve and Explainable Transformer for CB2 Receptor Ligand Activity Prediction",
@@ -1035,13 +1039,6 @@
       "venue": "IFIP International Summer School on Privacy and Identity Management, 78-93, 2024",
       "citations": 2,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:fQNAKQ3IYiAC"
-    },
-    {
-      "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
-      "year": "2026",
-      "venue": "arXiv preprint arXiv:2611.34778, 2026",
-      "citations": 1,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:nrtMV_XWKgEC"
     },
     {
       "title": "Beyond the Teacher: Understanding and Preserving Distillation Overshoot in Agentic On-Policy Distillation",
@@ -1077,6 +1074,13 @@
       "venue": "🏆 ICASSP 2026 (Oral), 2026",
       "citations": 1,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:SP6oXDckpogC"
+    },
+    {
+      "title": "When Evidence Vanishes: Distilling Visual-Evidence Dependency in Medical Vision-Language Models",
+      "year": "2026",
+      "venue": "arXiv preprint arXiv:2610.23469, 2026",
+      "citations": 1,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:_Re3VWB3Y0AC"
     },
     {
       "title": "UtoMe: Observation-Uncertainty-Guided Token Merging for Weather Foundation Models",
@@ -1168,13 +1172,6 @@
       "venue": "arXiv preprint arXiv:2610.13994, 2026",
       "citations": 0,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:tKAzc9rXhukC"
-    },
-    {
-      "title": "When Evidence Vanishes: Distilling Visual-Evidence Dependency in Medical Vision-Language Models",
-      "year": "2026",
-      "venue": "arXiv preprint arXiv:2610.23469, 2026",
-      "citations": 0,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:_Re3VWB3Y0AC"
     },
     {
       "title": "Boosting Active Learning with Knowledge Transfer",
