@@ -2260,3 +2260,18 @@ footer p {
   .homepage-v2 .compact-news .news-item { grid-template-columns: 52px minmax(0, 1fr); gap: 8px; }
   .homepage-v2 .compact-news .news-list time { font-size: 11px; }
 }
+
+/* Subtle year separators for the complete News list. */
+.homepage-v2 .compact-news .news-year-heading {
+  color: #697178;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 0 0 6px !important;
+  padding: 0 !important;
+}
+.homepage-v2 .compact-news .news-year-group + .news-year-group {
+  margin-top: 18px;
+  padding-top: 12px;
+  border-top: 1px solid #e7e8e9;
+}
