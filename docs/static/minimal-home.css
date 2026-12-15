@@ -2212,7 +2212,7 @@ footer p {
   .homepage-v2 .selected-publications .expand-mark { transition: none; }
 }
 
-/* Compact, dated News following the reference's list, with native disclosure. */
+/* Compact, dated News following the reference's list. All updates remain visible. */
 .homepage-v2 .opening-grid.news-stacked {
   grid-template-columns: minmax(0, 1fr);
   gap: 0;
@@ -2252,22 +2252,6 @@ footer p {
 .homepage-v2 .compact-news .news-update b { color: inherit; font-weight: 600; }
 .homepage-v2 .compact-news a { color: #1e6baf; font-weight: inherit; }
 .homepage-v2 .compact-news a:hover { color: #946247; text-underline-offset: 3px; }
-.homepage-v2 .compact-news .news-archive { margin: 12px 0 0; }
-.homepage-v2 .compact-news summary { display: flex; align-items: center; gap: 8px; width: fit-content; color: #1e6baf; font-size: 12px; cursor: pointer; list-style: none; }
-.homepage-v2 .compact-news summary::-webkit-details-marker { display: none; }
-.homepage-v2 .compact-news summary::before { content: ''; width: 6px; height: 6px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(-45deg); flex: 0 0 auto; margin-right: 2px; }
-.homepage-v2 .compact-news details[open] > summary::before { transform: rotate(45deg); margin-top: -4px; }
-.homepage-v2 .compact-news summary:hover { color: #946247; }
-.homepage-v2 .compact-news summary:focus-visible { outline: 2px solid #946247; outline-offset: 5px; }
-.homepage-v2 .compact-news .news-collapse-label { display: none; }
-.homepage-v2 .compact-news details[open] .news-expand-label { display: none; }
-.homepage-v2 .compact-news details[open] .news-collapse-label { display: inline; }
-.homepage-v2 .compact-news .news-older { margin-top: 10px; }
-.homepage-v2 .compact-news .news-all-collapsed { margin: 0; }
-.homepage-v2 .compact-news .news-all-collapsed > summary { width: 100%; gap: 11px; }
-.homepage-v2 .compact-news .news-all-collapsed h2 { margin: 0 !important; }
-.homepage-v2 .compact-news .news-summary-count { color: #697178; margin-left: auto; font-size: 12px; }
-.homepage-v2 .compact-news .news-all-collapsed > .news-list { margin-top: 16px; }
 @media (max-width: 620px) {
   .homepage-v2 .opening-grid.news-stacked, .homepage-v2 .compact-news { width: calc(100% - 36px); }
   .homepage-v2 .compact-news { margin-top: 34px; }
