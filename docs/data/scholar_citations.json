@@ -10,8 +10,8 @@
     "h_index": 17,
     "i10_index": 34,
     "paper_count": 77,
-    "updated": "2026-12-15",
-    "updated_at_utc": "2026-12-15T08:40:20+00:00",
+    "updated": "2026-12-16",
+    "updated_at_utc": "2026-12-16T05:02:39+00:00",
     "source": "serpapi"
   },
   "history": [
@@ -641,6 +641,10 @@
     },
     {
       "date": "2026-12-15",
+      "total_citations": 963
+    },
+    {
+      "date": "2026-12-16",
       "total_citations": 963
     }
   ],
