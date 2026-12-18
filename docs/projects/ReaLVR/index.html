@@ -27,7 +27,7 @@
   <meta name="theme-color" content="#363636">
   <link rel="icon" href="assets/realvr-robot-original.png?v=20260927-robot-v1" type="image/png">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro">
-  <link rel="stylesheet" href="style.css?v=iclr2027-hero-v1">
+  <link rel="stylesheet" href="style.css?v=iclr2027-abstract-v2">
   <script src="links.js?v=arxiv-2609-34563-code" defer></script><script src="script.js?v=20260927-story-v4" defer></script>
 </head>
 <body>
@@ -53,20 +53,20 @@
   <p class="publication-slogan">“Reasoning like humans. <span>Grounded in what you see.”</span></p>
   <div class="authors">
     <span class="author-block"><a href="https://openreview.net/profile?id=~Xi_Xiao2"><strong>Xi Xiao</strong></a><sup>1,2,*</sup></span>
-    <span class="author-block"><a href="https://openreview.net/profile?id=~Tianchen_Zhao1">Tianchen Zhao</a><sup>2</sup></span>
-    <span class="author-block"><a href="https://openreview.net/profile?id=~Youngeun_Kim1">Youngeun Kim</a><sup>2</sup></span>
-    <span class="author-block"><a href="https://openreview.net/profile?id=~Zhuowei_Li1">Zhuowei Li</a><sup>2</sup></span>
-    <span class="author-block"><a href="https://openreview.net/profile?id=~Linghan_Xu3">Linghan Xu</a><sup>2</sup></span>
-    <span class="author-block"><a href="https://openreview.net/profile?id=~Jiaye_Wu1">Jiaye Wu</a><sup>2</sup></span>
-    <span class="author-block"><a href="https://openreview.net/profile?id=~Zheng_Zhang50">Zheng Zhang</a><sup>2</sup></span>
-    <span class="author-block"><a href="https://openreview.net/profile?id=~Xiang_Xu3">Xiang Xu</a><sup>2</sup></span>
-    <span class="author-block"><a href="https://openreview.net/profile?id=~Xuanbai_Chen1">Xuanbai Chen</a><sup>2</sup></span>
-    <span class="author-block"><a href="https://openreview.net/profile?id=~Farhan_Tejani1">Farhan Tejani</a><sup>2</sup></span>
-    <span class="author-block"><a href="https://openreview.net/profile?id=~Jakub_Zablocki1">Jakub Zablocki</a><sup>2</sup></span>
-    <span class="author-block"><a href="https://openreview.net/profile?id=~Julia_Xu2">Julia Xu</a><sup>2</sup></span>
-    <span class="author-block"><a href="https://openreview.net/profile?id=~Yifan_Xing1">Yifan Xing</a><sup>2</sup></span>
+    <span class="author-block"><a href="https://openreview.net/profile?id=~Tianchen_Zhao1">Tianchen Zhao</a><sup>1</sup></span>
+    <span class="author-block"><a href="https://openreview.net/profile?id=~Youngeun_Kim1">Youngeun Kim</a><sup>1</sup></span>
+    <span class="author-block"><a href="https://openreview.net/profile?id=~Zhuowei_Li1">Zhuowei Li</a><sup>1</sup></span>
+    <span class="author-block"><a href="https://openreview.net/profile?id=~Linghan_Xu3">Linghan Xu</a><sup>1</sup></span>
+    <span class="author-block"><a href="https://openreview.net/profile?id=~Jiaye_Wu1">Jiaye Wu</a><sup>1</sup></span>
+    <span class="author-block"><a href="https://openreview.net/profile?id=~Zheng_Zhang50">Zheng Zhang</a><sup>1</sup></span>
+    <span class="author-block"><a href="https://openreview.net/profile?id=~Xiang_Xu3">Xiang Xu</a><sup>1</sup></span>
+    <span class="author-block"><a href="https://openreview.net/profile?id=~Xuanbai_Chen1">Xuanbai Chen</a><sup>1</sup></span>
+    <span class="author-block"><a href="https://openreview.net/profile?id=~Farhan_Tejani1">Farhan Tejani</a><sup>1</sup></span>
+    <span class="author-block"><a href="https://openreview.net/profile?id=~Jakub_Zablocki1">Jakub Zablocki</a><sup>1</sup></span>
+    <span class="author-block"><a href="https://openreview.net/profile?id=~Julia_Xu2">Julia Xu</a><sup>1</sup></span>
+    <span class="author-block"><a href="https://openreview.net/profile?id=~Yifan_Xing1">Yifan Xing</a><sup>1</sup></span>
   </div>
-  <div class="affiliations"><span><sup>1</sup> University of Alabama at Birmingham</span><span class="amazon-affiliation"><sup>2</sup> Amazon AGI</span></div>
+  <div class="affiliations"><span class="amazon-affiliation"><sup>1</sup> Amazon AGI</span><span><sup>2</sup> University of Alabama at Birmingham</span></div>
   <div class="email"><svg aria-hidden="true"><use href="#i-mail"/></svg><span><a href="mailto:xxiao@uab.edu">xxiao@uab.edu</a>, <a href="mailto:tianchz@amazon.com">tianchz@amazon.com</a></span></div>
   <p class="internship">* Work done during an internship at Amazon AGI.</p>
   <div class="resources" aria-label="Project resources">
@@ -78,8 +78,10 @@
 </section>
 <section id="abstract" class="overview wrap section" aria-labelledby="abstract-heading">
   <h2 id="abstract-heading">Abstract</h2>
-  <div class="prose"><p>Latent visual reasoning (LVR) enables multimodal large language models (MLLMs) to perform intermediate computation in continuous latent tokens rather than expressing every reasoning step in words. However, unlike textual CoT, latent reasoning is not directly observable, making it difficult to supervise what latent tokens learn. In this work, we first conduct a thorough analysis of latent-token behavior and identify a latent evidence-credit gap: latent tokens respond only weakly to image perturbations that alter the correct answer. We hypothesize that this issue stems from the lack of explicit supervision during GRPO training. These findings suggest that a final-answer reward provides too little guidance on what visual evidence to preserve or how credit should be assigned across latent tokens. To bridge this gap, we propose ReaLVR, which brings visual-evidence supervision to the model&#x27;s own free-running latent trajectories. ReaLVR contrasts correct and model-generated wrong answers to determine where stronger supervision is needed, and relevant and mismatched visual evidence to specify what to preserve. Across three model families, ReaLVR consistently outperforms evaluated LVR baselines, achieving the highest five-task average of 63.7% on Qwen2.5-VL-7B. Crucially, we are the first to scale visual reasoning in latent space, showing that our framework continues to deliver robust improvements at frontier model scales up to 235B. Further analyses show more question-sensitive latent-token positions, stronger alignment with relevant visual regions, and greater fixed-context dependence on the most attended latent tokens.</p>
-  <p><a href="https://arxiv.org/pdf/2609.34563v1">Author preprint PDF on arXiv</a> · <a href="https://arxiv.org/html/2609.34563v1">Full-text HTML on arXiv</a> · <a href="https://arxiv.org/abs/2609.34563v1">arXiv:2609.34563v1, 2026/09/28</a></p></div>
+  <div class="prose"><p>Latent visual reasoning (LVR) enables multimodal large language models (MLLMs) to perform intermediate computation in continuous latent tokens rather than expressing every reasoning step in words. However, unlike textual CoT, latent reasoning is not directly observable, making it difficult to supervise what latent tokens learn. In this work, we first conduct a thorough analysis of latent-token behavior and identify a latent evidence-credit gap: latent tokens respond only weakly to image perturbations that alter the correct answer. We hypothesize that this issue stems from the lack of explicit supervision during GRPO training. These findings suggest that a final-answer reward provides too little guidance on what visual evidence to preserve or how credit should be assigned across latent tokens.</p>
+  <p>To bridge this gap, we propose ReaLVR, which brings visual-evidence supervision to the model&#x27;s own free-running latent trajectories. ReaLVR contrasts correct and model-generated wrong answers to determine where stronger supervision is needed, and relevant and mismatched visual evidence to specify what to preserve.</p>
+  <p>Across three model families, ReaLVR consistently outperforms evaluated LVR baselines, achieving the highest five-task average of 63.7% on Qwen2.5-VL-7B. Crucially, we are the first to scale visual reasoning in latent space, showing that our framework continues to deliver robust improvements at frontier model scales up to 235B. Further analyses show more question-sensitive latent-token positions, stronger alignment with relevant visual regions, and greater fixed-context dependence on the most attended latent tokens.</p>
+  <p class="abstract-links"><a href="https://arxiv.org/pdf/2609.34563v1">Author preprint PDF on arXiv</a> · <a href="https://arxiv.org/html/2609.34563v1">Full-text HTML on arXiv</a> · <a href="https://arxiv.org/abs/2609.34563v1">arXiv:2609.34563v1, 2026/09/28</a></p></div>
 </section>
 <section class="animation-section wrap" aria-labelledby="animation-title">
   <div class="animation-heading"><div><span class="eyebrow">THE IDEA, IN MOTION</span><h2 id="animation-title">From what we see to how we reason.</h2></div><div class="motion-actions js-only"><button id="motion-replay" class="motion-button" disabled aria-label="Replay animation from the beginning">↺ Replay</button><button id="motion-toggle" class="motion-button" aria-pressed="false" disabled><span aria-hidden="true">Ⅱ</span> Pause</button></div></div>

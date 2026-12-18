@@ -193,3 +193,41 @@ h1{font-size:40px;line-height:45px;letter-spacing:normal}.authors{font-size:20px
   .hero .resource.unavailable { justify-content: center; min-height: 44px; padding: 9px 16px; font-size: 15px; }
   .hero .resource svg { width: 17px; height: 17px; }
 }
+
+/* A readable abstract with distinct motivation, method, and results paragraphs. */
+#abstract {
+  padding-top: 48px;
+  padding-bottom: 64px;
+}
+#abstract h2 {
+  margin: 0 0 30px;
+  text-align: center;
+}
+#abstract .prose {
+  max-width: 900px;
+}
+#abstract .prose p {
+  margin: 0 0 24px;
+  color: #555e6b;
+  font-size: 17px;
+  line-height: 1.85;
+}
+#abstract .prose .abstract-links {
+  margin: 30px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid #e8ecf2;
+  color: #687588;
+  font-size: 14px;
+  line-height: 1.85;
+}
+#abstract .abstract-links a {
+  text-decoration: underline;
+  text-decoration-color: #c7d5e7;
+  text-underline-offset: 4px;
+}
+@media (max-width: 640px) {
+  #abstract { padding-top: 34px; padding-bottom: 44px; }
+  #abstract h2 { margin-bottom: 25px; }
+  #abstract .prose p { margin-bottom: 21px; font-size: 15px; line-height: 1.9; }
+  #abstract .prose .abstract-links { margin-top: 26px; padding-top: 16px; font-size: 12px; }
+}
