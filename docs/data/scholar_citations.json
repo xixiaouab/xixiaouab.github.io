@@ -6,12 +6,12 @@
     "affiliation": "ORNL | UAB"
   },
   "summary": {
-    "total_citations": 999,
+    "total_citations": 947,
     "h_index": 17,
-    "i10_index": 34,
-    "paper_count": 77,
-    "updated": "2026-12-17",
-    "updated_at_utc": "2026-12-17T17:13:35+00:00",
+    "i10_index": 33,
+    "paper_count": 76,
+    "updated": "2026-12-18",
+    "updated_at_utc": "2026-12-18T16:47:08+00:00",
     "source": "serpapi"
   },
   "history": [
@@ -650,6 +650,10 @@
     {
       "date": "2026-12-17",
       "total_citations": 999
+    },
+    {
+      "date": "2026-12-18",
+      "total_citations": 947
     }
   ],
   "all_papers": [
@@ -673,13 +677,6 @@
       "venue": "COLM 2025, 2025",
       "citations": 57,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:zA6iFVUQeVQC"
-    },
-    {
-      "title": "Agent Harness Engineering: A Survey",
-      "year": "2026",
-      "venue": "OpenReview preprint, 2026",
-      "citations": 52,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:wbdj-CoPYUoC"
     },
     {
       "title": "Prompt-based adaptation in large-scale vision models: A survey",
@@ -976,7 +973,7 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:ye4kPcJQO24C"
     },
     {
-      "title": "Rethinking latent visual reasoning: Grounding latent reasoning in visual evidence",
+      "title": "Rethinking Latent Visual Reasoning: Grounding Latent Reasoning in Visual Evidence",
       "year": "2027",
       "venue": "ICLR 2027, 2027",
       "citations": 4,
@@ -1216,13 +1213,6 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:zA6iFVUQeVQC"
     },
     {
-      "title": "Agent Harness Engineering: A Survey",
-      "year": "2026",
-      "venue": "OpenReview preprint, 2026",
-      "citations": 52,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:wbdj-CoPYUoC"
-    },
-    {
       "title": "Prompt-based adaptation in large-scale vision models: A survey",
       "year": "2026",
       "venue": "TMLR 2026, 2026",
@@ -1249,6 +1239,13 @@
       "venue": "ICML 2025 Workshop on FM4LS, 2025",
       "citations": 34,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:HDshCWvjkbEC"
+    },
+    {
+      "title": "Sensitivity-lora: Low-load sensitivity-based fine-tuning for large language models",
+      "year": "2025",
+      "venue": "EMNLP Findings 2025, 2025",
+      "citations": 32,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:8AbLer7MMksC"
     }
   ]
 }
