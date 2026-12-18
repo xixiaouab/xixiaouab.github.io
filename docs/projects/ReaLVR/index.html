@@ -18,14 +18,16 @@
   <meta name="citation_author" content="Zablocki, Jakub">
   <meta name="citation_author" content="Xu, Julia">
   <meta name="citation_author" content="Xing, Yifan">
-  <meta name="citation_publication_date" content="2026/09/28">
+  <meta name="citation_publication_date" content="2027">
+  <meta name="citation_online_date" content="2026/09/28">
+  <meta name="citation_conference_title" content="International Conference on Learning Representations (ICLR)">
   <meta name="citation_doi" content="10.48550/arXiv.2609.34563">
   <meta name="citation_abstract_html_url" content="https://xixiaouab.github.io/projects/ReaLVR/">
   <link rel="canonical" href="https://xixiaouab.github.io/projects/ReaLVR/">
   <meta name="theme-color" content="#363636">
   <link rel="icon" href="assets/realvr-robot-original.png?v=20260927-robot-v1" type="image/png">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro">
-  <link rel="stylesheet" href="style.css?v=20260927-story-v4">
+  <link rel="stylesheet" href="style.css?v=iclr2027-hero-v1">
   <script src="links.js?v=arxiv-2609-34563-code" defer></script><script src="script.js?v=20260927-story-v4" defer></script>
 </head>
 <body>
@@ -46,8 +48,8 @@
 </div></header>
 <main id="top">
 <section class="hero wrap">
-  <div class="hero-meta"><span class="eyebrow">LATENT VISUAL REASONING</span><span class="meta-divider"></span><span class="preprint">Research project · 2026</span></div>
-  <h1 class="publication-title"><span class="title-lead"><img class="publication-mark" src="assets/realvr-robot-original.png?v=20260927-robot-v1" width="64" height="68" alt="" aria-hidden="true">Rethinking</span> Latent Visual Reasoning: Grounding Latent Reasoning in Visual Evidence</h1>
+  <div class="hero-meta"><span class="publication-venue">Accepted at <strong>ICLR 2027</strong></span></div>
+  <h1 class="publication-title"><span class="title-main"><span class="title-lead"><img class="publication-mark" src="assets/realvr-robot-original.png?v=20260927-robot-v1" width="64" height="68" alt="" aria-hidden="true">Rethinking</span> Latent Visual Reasoning:</span> <span class="title-subtitle">Grounding Latent Reasoning in Visual Evidence</span></h1>
   <p class="publication-slogan">“Reasoning like humans. <span>Grounded in what you see.”</span></p>
   <div class="authors">
     <span class="author-block"><a href="https://openreview.net/profile?id=~Xi_Xiao2"><strong>Xi Xiao</strong></a><sup>1,2,*</sup></span>
@@ -115,16 +117,17 @@
 </section>
 <section class="diagnostic section"><div class="wrap"><div class="section-label"><span>04</span> LOOKING INSIDE</div><div class="editorial-grid"><h2>Do the latent tokens<br><em>carry visual evidence?</em></h2><div class="prose"><p>Accuracy is only part of the story. We also probe whether latent representations respond to answer-changing visual evidence and whether answers depend on the selected tokens.</p><p>In a fixed-context diagnostic, replacing the eight most attended latent tokens reduces correct-answer probability by <strong>4 percentage points for LVR</strong> and <strong>11 points for ReaLVR</strong>. This measures local dependence with the remaining states held fixed.</p></div></div><div class="diagnostic-bars"><div><span>LVR · correct-answer probability</span><strong>67% <i>→</i> 63%</strong><span class="drop">−4 pp</span></div><div class="ours"><span>ReaLVR · correct-answer probability</span><strong>70% <i>→</i> 59%</strong><span class="drop">−11 pp</span></div></div><figure class="paper-figure"><img src="assets/counterfactual.webp" width="1800" height="1017" alt="Answer-changing image perturbations test whether latent token trajectories respond to visual evidence." loading="lazy"><figcaption><span>EVIDENCE SENSITIVITY</span> Controlled image changes reveal how latent trajectories react when the correct answer changes.</figcaption></figure></div></section>
 <section class="scope wrap"><h3>Scope &amp; open questions</h3><p>Fixed-context interventions measure local dependence, rather than a fully rerolled reasoning process or proof of faithful reasoning. Visual targets are less spatially specific without region annotations, and inference still uses a prescribed latent-token budget.</p></section>
-<section id="citation" class="citation wrap section"><div class="section-label"><span>05</span> CITATION</div><div class="citation-heading"><h2>Cite ReaLVR</h2><button id="copy-citation" class="copy-button js-only">Copy BibTeX</button></div><pre><code id="bibtex">@misc{xiao2026realvr,
+<section id="citation" class="citation wrap section"><div class="section-label"><span>05</span> CITATION</div><div class="citation-heading"><h2>Cite ReaLVR</h2><button id="copy-citation" class="copy-button js-only">Copy BibTeX</button></div><pre><code id="bibtex">@inproceedings{xiao2026realvr,
   title={Rethinking Latent Visual Reasoning: Grounding Latent Reasoning in Visual Evidence},
   author={Xi Xiao and Tianchen Zhao and Youngeun Kim and Zhuowei Li and Linghan Xu and Jiaye Wu and Zheng Zhang and Xiang Xu and Xuanbai Chen and Farhan Tejani and Jakub Zablocki and Julia Xu and Yifan Xing},
-  year={2026},
+  booktitle={International Conference on Learning Representations},
+  year={2027},
   eprint={2609.34563},
   archivePrefix={arXiv},
   primaryClass={cs.CV},
   doi={10.48550/arXiv.2609.34563},
   url={https://arxiv.org/abs/2609.34563},
-  note={Preprint}
+  note={Accepted at ICLR 2027}
 }</code></pre><span id="copy-status" class="sr-only" role="status"></span></section>
 </main>
 <footer><div class="wrap footer-inner"><a class="brand" href="#top">ReaLVR<span class="wordmark-dot">.</span></a><span>Grounding latent reasoning in visual evidence.</span><a href="mailto:xxiao@uab.edu">Contact <span aria-hidden="true">↗</span></a></div></footer>
