@@ -4,8 +4,8 @@
   --muted: #647080;
   --faint: #748092;
   --line: #e5e9ef;
-  --link: #285f96;
-  --link-dark: #174773;
+  --link: #2463b4;
+  --link-dark: #154781;
   font-family: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   font-size: 15px;
   line-height: 1.75;
@@ -51,7 +51,7 @@
   padding: 5px 8px;
   border-radius: 5px;
   background: #f5f7fa;
-  color: #435366;
+  color: var(--link);
   font-size: 13px;
   line-height: 1.6;
   font-weight: 600;
@@ -109,14 +109,14 @@
   margin-bottom: 7px;
 }
 .homepage-v2 .selected-publications .pub-title { font-size: 18px; line-height: 1.45; font-weight: 700; margin-bottom: 9px; }
-.homepage-v2 .selected-publications .pub-title a { color: #263b50; }
+.homepage-v2 .selected-publications .pub-title a { color: var(--research-blue); }
 .homepage-v2 .selected-publications .pub-title a:hover { color: var(--link); }
 .homepage-v2 .selected-publications .research-authors { color: #6b7583; font-size: 13px; line-height: 1.7; }
 .homepage-v2 .selected-publications .research-authors strong { color: #35465a; font-weight: 700; }
 .homepage-v2 .selected-publications .research-publication { align-items: baseline; gap: 7px 18px; margin-top: 10px; }
 .homepage-v2 .selected-publications .research-meta { color: #35465a; font-size: 13px; font-weight: 700; }
 .homepage-v2 .selected-publications .research-links { gap: 14px; font-size: 13px; }
-.homepage-v2 .selected-publications .research-links a { color: var(--link); text-decoration-color: #b4c6d8; }
+.homepage-v2 .selected-publications .research-links a { color: var(--research-blue); text-decoration-color: currentColor; }
 .homepage-v2 .selected-publications .pub-notes { color: #a44b42; font-size: 12px; line-height: 1.65; margin-top: 7px; }
 .homepage-v2 .selected-publications .research-contribution-note { font-size: 12px; color: var(--muted); margin-top: 20px; }
 
