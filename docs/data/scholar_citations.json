@@ -6,12 +6,12 @@
     "affiliation": "ORNL | UAB"
   },
   "summary": {
-    "total_citations": 962,
+    "total_citations": 965,
     "h_index": 17,
-    "i10_index": 34,
-    "paper_count": 75,
-    "updated": "2026-12-21",
-    "updated_at_utc": "2026-12-21T20:15:17+00:00",
+    "i10_index": 35,
+    "paper_count": 76,
+    "updated": "2026-12-22",
+    "updated_at_utc": "2026-12-22T17:58:46+00:00",
     "source": "serpapi"
   },
   "history": [
@@ -666,6 +666,10 @@
     {
       "date": "2026-12-21",
       "total_citations": 962
+    },
+    {
+      "date": "2026-12-22",
+      "total_citations": 965
     }
   ],
   "all_papers": [
@@ -887,6 +891,13 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:ULOm3_A8WrAC"
     },
     {
+      "title": "Toward agentic robotics: A large-scale study of harness design for robot-use agents",
+      "year": "2026",
+      "venue": "arXiv preprint arXiv:2611.34778, 2026",
+      "citations": 10,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:nrtMV_XWKgEC"
+    },
+    {
       "title": "Detail Consistent Stage-Wise Distillation for Efficient 3D MRI Segmentation",
       "year": "2026",
       "venue": "🏆 MICCAI 2026 (Spotlight), 2026",
@@ -906,13 +917,6 @@
       "venue": "2022 5th International Conference on Pattern Recognition and Artificial …, 2022",
       "citations": 10,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:0EnyYjriUFMC"
-    },
-    {
-      "title": "Toward agentic robotics: A large-scale study of harness design for robot-use agents",
-      "year": "2026",
-      "venue": "arXiv preprint arXiv:2611.34778, 2026",
-      "citations": 9,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:nrtMV_XWKgEC"
     },
     {
       "title": "SpaMEM: Benchmarking Dynamic Spatial Reasoning via Perception–Memory Integration in Embodied Environments",
@@ -957,6 +961,13 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:1qzjygNMrQYC"
     },
     {
+      "title": "Dynamic Hub-and-Spoke Memory for Streaming Video Understanding",
+      "year": "2026",
+      "venue": "EMNLP Findings 2026, 2026",
+      "citations": 6,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:PR6Y55bgFSsC"
+    },
+    {
       "title": "Dispersion Loss Counteracts Embedding Condensation and Improves Generalization in Small Language Models",
       "year": "2026",
       "venue": "ICML 2026, 2026",
@@ -985,13 +996,6 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:eflP2zaiRacC"
     },
     {
-      "title": "Dynamic Hub-and-Spoke Memory for Streaming Video Understanding",
-      "year": "2026",
-      "venue": "EMNLP Findings 2026, 2026",
-      "citations": 5,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:PR6Y55bgFSsC"
-    },
-    {
       "title": "Adapting Vision Foundation Models with Cascaded Semantics",
       "year": "2026",
       "venue": "TMLR 2026, 2026",
@@ -1002,7 +1006,7 @@
       "title": "GeoPriorclip: a foundational remote sensing vision-language model enhanced with cascaded geographic information priors",
       "year": "2026",
       "venue": "Geo-spatial Information Science, 1-24, 2026",
-      "citations": 4,
+      "citations": 5,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:K3LRdlH-MEoC"
     },
     {
@@ -1186,6 +1190,13 @@
       "venue": "arXiv preprint arXiv:2610.13994, 2026",
       "citations": 0,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:tKAzc9rXhukC"
+    },
+    {
+      "title": "Less Tokens, Better Forecasts: Sparse Residual Routing for Efficient Weather",
+      "year": "2026",
+      "venue": "Computer Vision-ECCV 2026: 19th European Conference, Malmö, Sweden …, 2026",
+      "citations": 0,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:Z5m8FVwuT1cC"
     },
     {
       "title": "Boosting Active Learning with Knowledge Transfer",
