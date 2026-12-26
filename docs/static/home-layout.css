@@ -232,3 +232,20 @@
   .homepage-v2 .profile-photo-frame { --avatar-width: 88px; --avatar-height: 110px; }
   .homepage-v2 .intro-heading h1 { font-size: 34px; }
 }
+
+
+/* Recent News stays visible; older year groups use a native disclosure. */
+.homepage-v2 .compact-news .news-more { margin-top: 10px; }
+.homepage-v2 .compact-news .news-more > summary {
+  width: fit-content;
+  padding: 8px 0;
+  color: var(--link);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.7;
+  cursor: pointer;
+}
+.homepage-v2 .compact-news .news-more > summary:hover { color: var(--link-dark); }
+.homepage-v2 .compact-news .news-more > summary:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; border-radius: 2px; }
+.homepage-v2 .compact-news .news-more[open] > summary { margin-bottom: 12px; }
+.homepage-v2 .compact-news .news-more-count { color: var(--muted); font-weight: 400; }
