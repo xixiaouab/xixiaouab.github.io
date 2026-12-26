@@ -6,7 +6,7 @@ Public location: https://xixiaouab.github.io/projects/ReaLVR/
 
 ## Update resource links
 
-Edit `links.js` and fill the `paper`, `code`, and `model` HTTPS URLs. The resource buttons enable automatically. Empty URLs remain disabled and expose “Coming soon” in the tooltip and accessible label.
+Edit `links.js` to update the `paper` and `code` HTTPS URLs. These are the two external resource buttons shown on the project page.
 
 ## Preview
 
@@ -27,3 +27,19 @@ Neutral black-and-white page layout with dark resource pills. The Amazon logo ke
 - The animation is a conceptual schematic, not a measured attention trace.
 
 Content corresponds to the 41-page arXiv manuscript preview dated September 25, 2026. Selected result rows retain the paper's numerical values. The 235B model is evaluated on three tasks only.
+
+## Citation
+
+```bibtex
+@inproceedings{xiao2026realvr,
+  title={Rethinking Latent Visual Reasoning: Grounding Latent Reasoning in Visual Evidence},
+  author={Xiao, Xi and Zhao, Tianchen and Kim, Youngeun and Li, Zhuowei and Xu, Linghan and Wu, Jiaye and Zhang, Zheng and Xu, Xiang and Chen, Xuanbai and Tejani, Farhan and Zablocki, Jakub and Xu, Julia and Xing, Yifan},
+  booktitle={The International Conference on Learning Representations},
+  year={2027},
+  eprint={2609.34563},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2609.34563},
+  note={Accepted at ICLR 2027}
+}
+```
