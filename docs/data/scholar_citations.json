@@ -6,12 +6,12 @@
     "affiliation": "ORNL | UAB"
   },
   "summary": {
-    "total_citations": 1005,
-    "h_index": 17,
+    "total_citations": 1008,
+    "h_index": 18,
     "i10_index": 36,
     "paper_count": 73,
-    "updated": "2026-12-28",
-    "updated_at_utc": "2026-12-28T21:30:37+00:00",
+    "updated": "2026-12-29",
+    "updated_at_utc": "2026-12-29T18:50:46+00:00",
     "source": "serpapi"
   },
   "history": [
@@ -694,6 +694,10 @@
     {
       "date": "2026-12-28",
       "total_citations": 1005
+    },
+    {
+      "date": "2026-12-29",
+      "total_citations": 1008
     }
   ],
   "all_papers": [
@@ -817,6 +821,13 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:eq2jaN3J8jMC"
     },
     {
+      "title": "Mgd-yolo: An enhanced road defect detection algorithm based on multi-scale attention feature fusion",
+      "year": "2025",
+      "venue": "Computers, Materials & Continua 84 (3), 5613-5635, 2025",
+      "citations": 18,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:hMod-77fHWUC"
+    },
+    {
       "title": "Rethinking Layer-Wise Information Allocation for Vision Foundation Model Adaptation",
       "year": "2026",
       "venue": "ACM MM 2026, 2026",
@@ -836,13 +847,6 @@
       "venue": "NeurIPS 2025, 2026",
       "citations": 17,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:9vf0nzSNQJEC"
-    },
-    {
-      "title": "Mgd-yolo: An enhanced road defect detection algorithm based on multi-scale attention feature fusion",
-      "year": "2025",
-      "venue": "Computers, Materials & Continua 84 (3), 5613-5635, 2025",
-      "citations": 17,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:hMod-77fHWUC"
     },
     {
       "title": "Td-rd: A top-down benchmark with real-time framework for road damage detection",
@@ -918,7 +922,7 @@
       "title": "ETT-CKGE: Efficient Task-Driven Tokens for Continual Knowledge Graph Embedding",
       "year": "2025",
       "venue": "ECML PKDD 2025, 2025",
-      "citations": 11,
+      "citations": 12,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:CHSYGLWDkRkC"
     },
     {
@@ -964,6 +968,13 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:iH-uZ7U-co4C"
     },
     {
+      "title": "Rethinking Latent Visual Reasoning: Grounding Latent Reasoning in Visual Evidence",
+      "year": "2027",
+      "venue": "ICLR 2027, 2027",
+      "citations": 8,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:kzcrU_BdoSEC"
+    },
+    {
       "title": "Unified Multi-Stage Flow Matching via Conditional Dependent Coupling",
       "year": "2026",
       "venue": "NeurIPS 2026, 2026",
@@ -983,13 +994,6 @@
       "venue": "ECCV 2026, 2026",
       "citations": 8,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:1qzjygNMrQYC"
-    },
-    {
-      "title": "Rethinking Latent Visual Reasoning: Grounding Latent Reasoning in Visual Evidence",
-      "year": "2027",
-      "venue": "ICLR 2027, 2027",
-      "citations": 7,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=Q4DnRVgAAAAJ&pagesize=100&citation_for_view=Q4DnRVgAAAAJ:kzcrU_BdoSEC"
     },
     {
       "title": "Dynamic Hub-and-Spoke Memory for Streaming Video Understanding",
